@@ -7,7 +7,7 @@ jstack is a small collection of portable [Agent Skills](https://agentskills.io/)
 ## Skills
 
 - **ticket** — turn an idea into something another agent can pick up
-- **pickup** — understand the work, implement it, verify it, get it review-ready
+- **pickup** — get the work review-ready and record what the next task can reuse
 - **review** — find real problems without inventing fake ones
 - **improve** — find and fix one worthwhile source of maintenance friction
 - **ship** — make sure the work is ready, then land it

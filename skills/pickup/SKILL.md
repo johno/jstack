@@ -66,6 +66,8 @@ If a check cannot be run, say exactly which check and why. Do not describe unrun
 
 ## 5. Make it review-ready
 
+If the user clarifies a repo convention or you verify a fix for a recurring mistake, write one sentence in the repo instructions saying when it applies and what to do. Use `AGENTS.md` if no instructions exist. Update stale guidance in place. Skip one-offs and anything already covered.
+
 Create or update the repository's normal reviewable change when that capability is available.
 
 The review context should make clear:
