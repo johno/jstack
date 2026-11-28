@@ -21,6 +21,8 @@ Before looking for defects:
 - Read relevant tests and existing abstractions.
 - Distinguish behavior introduced by this change from pre-existing behavior.
 
+On a re-review, read the previous findings and their resolutions. Verify fixes against the current revision and focus on what changed since the last review. Reopen a dismissed finding only when new evidence changes the conclusion.
+
 Do not review a patch as isolated text when the repository provides the context needed to understand it.
 
 ## 2. Generate candidate findings
