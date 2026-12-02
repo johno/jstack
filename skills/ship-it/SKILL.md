@@ -1,9 +1,9 @@
 ---
-name: ship
+name: ship-it
 description: Verify that a change is genuinely ready to land, then merge or otherwise ship it using repository-local policy and close out the associated work. Use when asked to merge, land, ship, or finalize an implemented change.
 ---
 
-# Ship
+# Ship it
 
 Treat shipping as an irreversible boundary.
 

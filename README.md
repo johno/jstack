@@ -10,7 +10,7 @@ jstack is a small collection of portable [Agent Skills](https://agentskills.io/)
 - **pickup** — get the work review-ready and record what the next task can reuse
 - **review** — find real problems without inventing fake ones
 - **improve** — find and fix one worthwhile source of maintenance friction
-- **ship** — make sure the work is ready, then land it
+- **ship-it** — make sure the work is ready, then land it
 - **handoff** — leave enough context for someone else to keep going
 - **cleanup** — clean up branches and worktrees without deleting anything important
 
@@ -48,7 +48,7 @@ skills/
   pickup/SKILL.md
   review/SKILL.md
   improve/SKILL.md
-  ship/SKILL.md
+  ship-it/SKILL.md
   handoff/SKILL.md
   cleanup/SKILL.md
 ```
