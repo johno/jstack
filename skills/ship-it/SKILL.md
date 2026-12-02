@@ -28,6 +28,7 @@ When applicable, verify:
 
 - the automated checks the repository expects for this change are passing
 - relevant tests cover the changed behavior
+- evidence shows the affected user flows reached their expected outcomes on this revision (reuse applicable CI results)
 - static analysis and build checks pass
 - migrations, generated artifacts, or deployment prerequisites are accounted for
 - required human or automated review has happened on the current revision

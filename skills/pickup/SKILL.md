@@ -15,7 +15,7 @@ Read the work item and the context around it before changing code.
 
 - Read its description, comments, related work, blockers, and sub-tasks when available.
 - Refresh source-control state, then read repository instructions from the branch the change will target. A local checkout can be stale.
-- Read the code, tests, documentation, and configuration the change touches.
+- Read the code, tests, documentation, and configuration the change touches, including any mapped user flows.
 - Reconcile the work item with the current repository state. Tickets can be stale.
 - Identify the user-visible or system-visible outcome the work is actually trying to produce.
 - Preserve explicit constraints, but do not blindly preserve implementation suggestions that no longer fit the code.
@@ -40,6 +40,7 @@ Make the smallest coherent change that satisfies the work item.
 
 - Follow local architecture, naming, typing, state-management, and testing conventions.
 - Change tests and documentation with the behavior they describe.
+- Record a new user flow in the repo's verification guide, or update its entry when the user path or expected result changes.
 - Cover important failure paths and boundary conditions, not only the happy path.
 - Avoid compatibility layers, abstractions, or configurability that the requirement does not need.
 - Do not modify unrelated files just because you noticed them.
@@ -50,7 +51,7 @@ When the current design makes the requested change awkward, fix the relevant des
 
 Run the narrowest useful checks first, then the repository's documented broader verification before declaring the change ready.
 
-Confirm the checks actually exercise the changed code. A repository-wide command or a passing hosted check may not cover every part of the repository.
+Confirm the checks actually exercise the changed code. For a user-facing change, replay the affected flow through its public entry point and check the observable result. An existing end-to-end test can supply that evidence.
 
 Verification should normally include, when applicable:
 

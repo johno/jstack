@@ -8,6 +8,7 @@ jstack is a small collection of portable [Agent Skills](https://agentskills.io/)
 
 - **ticket** — turn an idea into something another agent can pick up
 - **pickup** — get the work review-ready and record what the next task can reuse
+- **[verify](skills/verify/SKILL.md)** — map a user flow and replay it through the CLI or browser
 - **review** — find real problems without inventing fake ones
 - **improve** — find and fix one worthwhile source of maintenance friction
 - **ship-it** — make sure the work is ready, then land it
@@ -46,6 +47,7 @@ npx skills add johno/jstack --skill review
 skills/
   ticket/SKILL.md
   pickup/SKILL.md
+  verify/SKILL.md
   review/SKILL.md
   improve/SKILL.md
   ship-it/SKILL.md
