@@ -19,6 +19,7 @@ Before looking for defects:
 - Understand the intended behavior and boundaries of the change.
 - Inspect the diff and enough surrounding code to understand the execution path.
 - Read relevant tests and existing abstractions.
+- Compare the evidence with the affected user flow. If the check could pass with the reported bug still present, replay the disputed step and inspect its result when practical.
 - Distinguish behavior introduced by this change from pre-existing behavior.
 
 On a re-review, read the previous findings and their resolutions. Verify fixes against the current revision and focus on what changed since the last review. Reopen a dismissed finding only when new evidence changes the conclusion.

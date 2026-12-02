@@ -51,7 +51,7 @@ Verified code locations, existing abstractions to reuse, constraints, likely app
 
 A short checklist of observable outcomes that prove the work is complete.
 
-Include reproduction or verification steps when they materially reduce ambiguity.
+Include reproduction or verification steps when they materially reduce ambiguity. For user-facing work, link the affected flow in the repo's feature map if one exists. For a new flow, describe the starting state, user action, and expected result.
 
 ## 4. Create or return the work item
 
