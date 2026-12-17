@@ -13,6 +13,7 @@ jstack is a small collection of portable [Agent Skills](https://agentskills.io/)
 - **improve** — find and fix one worthwhile source of maintenance friction
 - **ship-it** — make sure the work is ready, then land it
 - **handoff** — leave enough context for someone else to keep going
+- **[catchup](skills/catchup/SKILL.md)** — figure out what's changed and what's still worth doing
 - **cleanup** — clean up branches and worktrees without deleting anything important
 
 That's the stack.
@@ -52,6 +53,7 @@ skills/
   improve/SKILL.md
   ship-it/SKILL.md
   handoff/SKILL.md
+  catchup/SKILL.md
   cleanup/SKILL.md
 ```
 
